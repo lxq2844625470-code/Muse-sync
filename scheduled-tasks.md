@@ -1,6 +1,6 @@
 # 定时任务清单
 
-最后核对：2026-12-06（以 cron.list 为准，只写能看到的事实）。
+最后核对：2026-12-09（以 cron.list 为准，只写能看到的事实）。完整 Prompt 与依赖见本仓 `SCHEDULES_BACKUP.md` 及 `schedules/`。
 
 ## 启用中
 
@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | douyin-daily-digest-0600（抖音收藏每日整理） | 每天 06:00 | 整理抖音收藏的新增内容，做成 PDF 日报发给用户 | 启用 |
 | steam-price-watch-daily-0900（Steam 游戏降价盯梢） | 每天约 09:42 | 查 8 款 Steam 游戏的国区价，免费或 5 折以下时提醒 | 启用 |
-| amd-points-redeem-daily（AMD 积分每天兑 20 分） | 每天约 09:42 | 把 AMD 开发者积分每天兑 20 分，换成 Radeon Cloud 算力 | 启用 |
+| amd-points-redeem-daily（AMD 积分每天兑 20 分） | 每天约 09:42 | 把 AMD 开发者积分每天兑 20 分，换成 Radeon Cloud 算力 | 启用；2026-12-04 至 12-09 连续 6 天因登录过期失败，待用户重登 MOYI1 |
 
 ## 已暂停 / 已停用
 
