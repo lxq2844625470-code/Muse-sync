@@ -22,4 +22,6 @@
 | 华为积分闲鱼 / 小红书找卖家 | 找 7 万分以上、250 元以下卖家并私信问价 | 进行中；已联系 23 人，小红书哈嘿哈哈 77000 分 ¥220 已回“有的”，待用户决定；不付款不下单 |
 | ChatGPT Plus 充值 | 找大陆居民低成本合规充 Plus 的办法 | 待用户答复有无 iPhone/iPad 及 Starryblu 发卡页显示；首选 0 元试 Starryblu |
 
+| Muse-sync 每日 GitHub 同步 | 每天把 Muse 家底同步到 GitHub 私有仓 lxq2844625470-code/Muse-sync（只同步 Markdown） | 进行中；每天约 23:18 自动同步，有变化才推 |
+
 注：本表是简表，完整记忆见本仓 `MEMORY.md` 与 `memory/`，完整目标说明见 `goals/` 下各目标的 GOAL.md。
