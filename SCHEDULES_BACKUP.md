@@ -1,6 +1,6 @@
 # 定时任务备份 SCHEDULES_BACKUP.md
 
-最后核对：2026-12-09 23:18（以 `cron.list` + `cron.view` 为准）。
+最后核对：2026-12-11 23:18（以 `cron.list` + `cron.view` 为准）。
 用途：迁移时定时任务本身迁不过去，按这份清单在新环境重建。完整 Prompt 原文见本包 `schedules/` 下对应的 5 个定义文件（文件名即任务 id + 时间）。
 
 ## 迁不过去的 3 样东西（重建时注意）
@@ -15,7 +15,7 @@
 | --- | --- | --- | --- |
 | `douyin-daily-digest-0600`（抖音收藏每日整理） | 每天 06:00，Asia/Shanghai | 整理抖音收藏新增内容，做成 PDF 日报 | 云浏览器抖音登录（账号弥城 micheng83910，登录过期就停下来请用户自己重登，不自行登录）；`douyin_video_summaries` skill；`~/workspace/douyin_analysis/analyze_video.py`；基线 `~/workspace/goals/douyin-favorites-daily-digest/hidden_files/favorites-watermark.md`；PDF 字体与 `build_heji.py` |
 | `steam-price-watch-daily-0900`（Steam 游戏降价盯梢） | 每天约 09:42（@user.current） | 查 8 款 Steam 游戏国区价，免费或 5 折以下才提醒，没有就安静 | Steam 官方 appdetails 接口（cc=CN）；脚本 `~/workspace/steam-price-watch/check_steam_prices.py` + `games.json` + `state.json`；清单：GTA5 增强版、双人成行、巫师3、大表哥、赛博朋克2077、空洞骑士、看门狗：军团、哈迪斯2 |
-| `amd-points-redeem-daily`（AMD 积分每天兑 20 分） | 每天约 09:42（@user.current） | 把 AMD 开发者积分每天兑 20 分换 Radeon Cloud 算力 | 云浏览器；AMD 开发者站账号 MOYI1（Level 2，150 分，1 分=1 小时，每天最多兑 20 分）；Radeon Cloud / ModelScope 账号 MOYI0802 登录。注意：2026-12-04 至 12-09 连续 6 天因登录过期兑换失败，12-04 兑出的 20 小时券码仍未充进 Radeon Cloud，约 2027-01-03 前须用掉，重建后先让用户重登 MOYI1 再兑 |
+| `amd-points-redeem-daily`（AMD 积分每天兑 20 分） | 每天约 09:42（@user.current） | 把 AMD 开发者积分每天兑 20 分换 Radeon Cloud 算力 | 云浏览器；AMD 开发者站账号 MOYI1（Level 2，150 分，1 分=1 小时，每天最多兑 20 分）；Radeon Cloud / ModelScope 账号 MOYI0802 登录。注意：2026-12-04 至 12-11 连续 8 天因登录过期兑换失败，12-04 兑出的 20 小时券码仍未充进 Radeon Cloud，约 2027-01-03 前须用掉，重建后先让用户重登 MOYI1 再兑 |
 
 ## 已暂停 / 已停用（3 个，定义保留、可恢复的只有第 1 个）
 

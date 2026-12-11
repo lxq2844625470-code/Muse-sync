@@ -135,7 +135,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **JaySun_ACE** — `~/memory/people/jaysun-ace.md` — 抖音创作者；其湖畔秋日背影视频于 2026-12-02 以 87 分入选当日爆款逆向 2 条（A 轨）。
 - **龚羊羊** — `~/memory/people/gong-yang-yang.md` — 抖音创作者；其霓虹夜市街头视频于 2026-12-02 以 85 分入选当日爆款逆向 2 条（A 轨）。
 - **Jack** — `~/memory/people/jack.md` — EB01-M1 灵巧手导学课飞书页面的权限联系人；用户正在学习该课程，已获 14 页报告与 17 页知识点文件，6 个子页面仍需向 Jack 申请权限；2026-12-03 已备好第 6 节申请话术、尚未发出。
-- **ad游戏** — `~/memory/people/ad-you-xi.md` — 抖音创作者；用户于 2026-12-02 分享其 Steam 游戏视频，Muse 已逐帧核对并设好每日降价盯梢；2026-12-04 双人成行折扣结束回原价，其余 5 款仍在打折，2026-12-05 复查无新提醒。
+- **ad游戏** — `~/memory/people/ad-you-xi.md` — 抖音创作者；用户于 2026-12-02 分享其 Steam 游戏视频，Muse 已逐帧核对并设好每日降价盯梢；2026-12-10 大表哥与看门狗涨回原价，GTA5 等仍在打折，空洞骑士已于 12-08 达提醒阈值。
 - **FredTalk** — `~/memory/people/fredtalk.md` — 抖音创作者；用户收藏的其《反重力必装的8个插件》视频（4 分 09 秒）于 2026-12-03 收入抖音收藏日报。
 - **智能体阿朱** — `~/memory/people/zhi-neng-ti-a-zhu.md` — 抖音创作者；用户收藏的其《一条视频讲清楚目前主流AI热词》视频（30 分 59.6 秒）于 2026-12-03 收入抖音收藏日报。
 - **群像捕捉器** — `~/memory/people/qun-xiang-bu-zhuo-qi.md` — 抖音创作者；用户收藏的其《大肥鱼！冲冲冲！左手生成提示词，右手输出数字孪生》视频（30.0 秒）于 2026-12-03 收入抖音收藏日报。
@@ -186,3 +186,6 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **懂点大模型** — `~/memory/people/dong-dian-da-mo-xing.md` — 抖音创作者；用户收藏的其视频《AI 核心概念解析，从底层架构到 Agent 应用》（12:10）于 2026-12-09 收入抖音收藏日报。
 - **南搞** — `~/memory/people/nan-gao.md` — 抖音创作者；用户收藏的其图文《秋冬少年感叠穿合集分享》（9 张图、24 套）于 2026-12-09 收入抖音收藏日报。
 - **陳晨** — `~/memory/people/chen-chen.md` — 抖音创作者；用户收藏的其图文《秋冬毛衣少年感穿搭大合集（叠穿篇）》（9 张图、26 套）于 2026-12-09 收入抖音收藏日报。
+- **Wind** — `~/memory/people/wind.md` — 抖音创作者；用户收藏的其视频《反重力迎来重磅更新：普通人最需要知道的 7 个点》（2:13）于 2026-12-10 收入抖音收藏日报。
+- **弥弘** — `~/memory/people/mi-hong.md` — 抖音创作者；用户收藏的其视频《十多块钱低价好物分享》（13:01）于 2026-12-11 收入抖音收藏日报。
+- **以太Max** — `~/memory/people/yi-tai-max.md` — 抖音创作者；用户收藏的其视频《Muse 视频保姆级教程，入门到出片一步到位》（7:36）于 2026-12-11 收入抖音收藏日报。
